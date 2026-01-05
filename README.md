@@ -1,43 +1,46 @@
+<!-- ===================== ANIMATED BANNER ===================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Ritik%20Gupta&fontSize=42&fontAlignY=40&desc=Software%20Developer%20|%20MERN%20|%20Machine%20Learning&descAlignY=60&animation=fadeIn" />
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=3000&color=36BCF7&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Ritik+Gupta;Software+Developer;Full+Stack+(MERN)+%7C+Machine+Learning;Open+to+Internships+%26+SDE+Roles" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&lines=I+build+scalable+web+apps;I+train+ML+models+that+solve+real+problems;I+love+DSA+and+clean+architecture;Open+to+Internships+and+SDE+Roles" />
 </p>
 
-<h3 align="center">
-Building scalable web applications & intelligent ML systems
-</h3>
+---
+
+## 👋 About Me
+
+I’m **Ritik Gupta**, a **Software Developer** passionate about building  
+**scalable web applications** and **intelligent ML systems**.
+
+- 🎓 Engineering student
+- 💻 Strong in **DSA & problem solving**
+- 🌐 Full Stack Developer (**MERN**)
+- 🤖 Worked on **ML & Deep Learning projects**
+- 🚀 Focused on **real-world, production-level solutions**
+- 🎯 Actively seeking **SDE / Internship opportunities**
+
+📫 **Email:** ritiknitc@gmail.com
 
 ---
 
-## 👨‍💻 About Me
-- 🎓 Engineering student passionate about **Software Development**
-- 💻 Strong in **DSA, Problem Solving & System Thinking**
-- 🌐 Full Stack Developer using **MERN Stack**
-- 🤖 Worked on **Machine Learning & Deep Learning projects**
-- 🚀 Actively building **real-world, production-level apps**
-- 🎯 Seeking **SDE / Full Stack / ML Internships**
+## 🧠 Tech Stack
 
-📫 **Email:** your-email@gmail.com  
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
+### 💻 Languages
 <p>
   <img src="https://skillicons.dev/icons?i=cpp,js,python" />
 </p>
 
-### Web Development
+### 🌐 Web Development
 <p>
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,tailwind" />
 </p>
 
-### Databases & Cloud
+### 🗄️ Database & Cloud
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,firebase" />
 </p>
 
-### ML / Tools
+### 🤖 Machine Learning & Tools
 <p>
   <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
 </p>
@@ -47,20 +50,20 @@ Building scalable web applications & intelligent ML systems
 ## 🚀 Featured Projects
 
 ### 📊 Excel Analytics Platform (MERN + AI)
-- Upload Excel files & generate interactive charts
-- User/Admin authentication
-- AI-powered data insights
-- Tech: React, Node.js, MongoDB, Chart.js
+- Full-stack analytics dashboard for Excel data
+- Authentication, file upload & interactive charts
+- AI-powered insights for decision making  
+**Tech:** React, Node.js, MongoDB
 
 🔗 https://github.com/gupta-ritik
 
 ---
 
 ### 🏠 Real Estate Price Prediction Web App
-- ML-based house price prediction
+- ML-based house price prediction system
 - Firebase Google Authentication
-- Clean UI + backend integration
-- Tech: Python, ML Models, Firebase, Web UI
+- Clean UI with backend integration  
+**Tech:** Python, ML, Firebase
 
 🔗 https://github.com/gupta-ritik
 
@@ -68,36 +71,44 @@ Building scalable web applications & intelligent ML systems
 
 ### 🧠 Brain Tumor Detection (Deep Learning)
 - CNN-based medical image classification
-- Transfer Learning (AlexNet, VGG16)
-- Focus on accuracy & healthcare use-case
-- Tech: Python, TensorFlow, Keras
+- Transfer Learning using **VGG16 & AlexNet**
+- Focus on accuracy & generalization  
+**Tech:** TensorFlow, Keras
 
 🔗 https://github.com/gupta-ritik
 
 ---
 
-## 📈 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gupta-ritik&show_icons=true&theme=tokyonight" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=gupta-ritik&show_icons=true&theme=github_dark" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=gupta-ritik&theme=github-dark" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gupta-ritik&theme=tokyonight" />
+  <img width="60%" src="https://github-readme-activity-graph.vercel.app/graph?username=gupta-ritik&theme=github-dark" />
 </p>
 
 ---
 
-## 🌐 Coding Profiles & Links
-- 💼 LinkedIn: https://linkedin.com/in/your-link
-- 🧠 LeetCode: https://leetcode.com/your-id
-- 🧩 Codeforces: https://codeforces.com/profile/your-id
+
+
+## 🐍 Contribution Snake (Animated)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+</p>
 
 ---
 
 ## 👀 Profile Views
-![Profile Views](https://komarev.com/ghpvc/?username=gupta-ritik&color=blue)
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gupta-ritik&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
 
 ---
 
-⭐ *Always learning. Always building.*
+<!-- ===================== FOOTER ===================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
