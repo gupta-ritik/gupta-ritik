@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-labelledby="title description">
+  <title id="title">Ritik Gupta — developer terminal</title>
+  <desc id="description">Software Engineer working in Agentic AI, Machine Learning, and Backend Engineering. NIT Calicut, B.Tech 2026.</desc>
+  <style>
+    text { font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    .prompt { fill: #62eea4; font-size: 23px; }
+    .command { fill: #e4ecf7; font-size: 23px; }
+    .output { fill: #77baff; font-size: 23px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .type-who { animation: typing .55s steps(6, end) .2s both; }
+      .type-focus { animation: typing .9s steps(13, end) 1.15s both; }
+      .who { animation: reveal .16s ease-out .78s both; }
+      .next { animation: reveal .1s ease-out 1.05s both; }
+      .focus { animation: reveal .16s ease-out 2.1s both; }
+      .ready { animation: reveal .16s ease-out 2.4s both; }
+      .cursor { animation: blink 1.1s step-end 2.56s 6; }
+    }
+    @keyframes typing { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <defs>
+    <clipPath id="who-input"><g transform="translate(73 0)"><rect class="type-who" width="88" height="360"/></g></clipPath>
+    <clipPath id="focus-input"><g transform="translate(73 0)"><rect class="type-focus" width="185" height="360"/></g></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="718" height="358" rx="16" fill="#090d14" stroke="#29394d" stroke-width="2"/>
+  <path d="M17 2h686a15 15 0 0 1 15 15v32H2V17A15 15 0 0 1 17 2Z" fill="#111a27"/>
+  <path d="M2 49h716" stroke="#29394d"/>
+  <circle cx="25" cy="25" r="6" fill="#ff625b"/>
+  <circle cx="46" cy="25" r="6" fill="#ffc04f"/>
+  <circle cx="67" cy="25" r="6" fill="#62eea4"/>
+  <text x="360" y="32" text-anchor="middle" fill="#a8bbd1" font-size="18">ritik@dev — zsh</text>
+  <text x="694" y="32" text-anchor="end" fill="#77baff" font-size="17">~/</text>
+
+  <text class="prompt" x="28" y="91">~ %</text>
+  <text class="command" x="73" y="91" clip-path="url(#who-input)">whoami</text>
+  <g class="who">
+    <text x="27" y="154" fill="#f0f5fc" font-size="58" font-weight="700">Ritik Gupta</text>
+    <text x="29" y="187" fill="#77baff" font-size="25">Software Engineer</text>
+  </g>
+
+  <g class="next">
+    <text class="prompt" x="28" y="232">~ %</text>
+    <text class="command" x="73" y="232" clip-path="url(#focus-input)">cat focus.txt</text>
+  </g>
+  <g class="focus">
+    <text class="output" x="29" y="269">Agentic AI / Machine Learning</text>
+    <text class="output" x="29" y="301">Backend Engineering</text>
+  </g>
+  <g class="ready">
+    <text class="prompt" x="28" y="337">~ %</text>
+    <rect class="cursor" x="73" y="320" width="13" height="21" rx="1" fill="#62eea4"/>
+  </g>
+</svg>

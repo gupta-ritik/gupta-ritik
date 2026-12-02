@@ -1,91 +1,51 @@
-<!-- RITIK GUPTA | GitHub Profile -->
-<div align="center">
-  <img width="100%" alt="Ritik Gupta — Software Engineer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090D16,50:172554,100:7C3AED&amp;height=220&amp;section=header&amp;text=RITIK%20GUPTA&amp;fontColor=E2E8F0&amp;fontSize=48&amp;fontAlignY=38&amp;desc=Software%20Engineer%20%2F%20Agentic%20AI%20%2F%20Backend%20Systems&amp;descAlignY=58&amp;descSize=16&amp;animation=fadeIn" />
-  <img alt="Engineering focus" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+intelligent+software+systems;Agentic+AI+%7C+Backend+Engineering;From+prototype+to+production;Always+building.+Always+learning." />
-  <p><b>Software Engineer · NIT Calicut '26 · India</b></p>
-  <a href="https://grand-theft-developer-xi.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /></a>
-  <a href="mailto:ritiknitc@gmail.com"><img alt="Email" src="https://img.shields.io/badge/CONTACT-0D1117?style=for-the-badge&amp;logo=gmail&amp;logoColor=58A6FF" /></a>
-  <a href="https://github.com/gupta-ritik"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
-</div>
+<p align="center">
+  <img src="assets/terminal.svg" width="720" alt="Ritik Gupta — Software Engineer. Agentic AI, Machine Learning, and Backend Engineering." />
+</p>
 
-## 01 / Engineer profile
+## `whoami`
 
-```python
-class SoftwareEngineer:
-    name = "Ritik Gupta"
-    role = "Associate Software Engineer (AI/ML)"
-    education = "B.Tech, EEE — NIT Calicut"
-    focus = ["Agentic AI", "Backend Engineering", "Machine Learning"]
-    learning = ["Distributed Systems", "System Design", "Competitive Programming"]
-    mission = "Build reliable software that solves meaningful problems."
-```
+I’m Ritik Gupta, a **Software Engineer** working on agentic AI, machine learning, and backend systems. I build AI workflows with explicit validation and APIs that make each step observable.
 
-I build intelligent applications that connect AI models, robust backend services and usable interfaces. My interests span agent orchestration, data intelligence, API design, machine learning and scalable software architecture.
+**NIT Calicut · B.Tech 2026**
 
-## 02 / Selected engineering projects
+## `ls ~/projects`
 
-| Project | Engineering focus | Stack |
-| :--- | :--- | :--- |
-| [Text-to-SQL](https://github.com/gupta-ritik/Text-to-SQL) · [Live](https://text-to-sql-rho.vercel.app/) | Natural-language analytics, SQL validation and agent orchestration | LangGraph, FastAPI, Next.js, PostgreSQL |
-| [CareFlow](https://github.com/gupta-ritik/CareFlow) | Agentic healthcare application | Agentic AI, healthcare workflows |
-| [AI Academy](https://github.com/gupta-ritik/LangGraph) · [Live](https://ai-academy-six-phi.vercel.app/) | Learning resources for LangGraph and MCP | AI engineering, technical education |
-| [ScrapeIT](https://github.com/gupta-ritik/ScrapeIT) | Web scraping and data extraction | Automation, data engineering |
-| [Grand Theft Developer](https://github.com/gupta-ritik/GTA6) · [Live](https://grand-theft-developer-xi.vercel.app/) | Cinematic, interactive developer portfolio | React, GSAP, Vite |
+**[Text-to-SQL AI Agent](https://github.com/gupta-ritik/Text-to-SQL)** · [Live demo](https://text-to-sql-rho.vercel.app/)<br />
+Turns natural-language questions into validated, read-only PostgreSQL queries with result tables and charts.<br />
+`LangGraph` · `FastAPI` · `PostgreSQL` · `Next.js`
 
-## 03 / Engineering toolkit
+**[CareFlow](https://github.com/gupta-ritik/CareFlow)** · [Live demo](https://careflow-tan.vercel.app/)<br />
+Coordinates hospital discharge paperwork, surfaces departmental blockers, and routes sensitive actions for human approval.<br />
+`LangGraph` · `FastAPI` · `PostgreSQL` · `Redis`
 
-**Languages**
+**[AI Academy](https://github.com/gupta-ritik/LangGraph)** (private source) · [Live demo](https://ai-academy-six-phi.vercel.app/) (sign-in)<br />
+Turns LangGraph notebooks into lessons with interactive workflow graphs and study-progress tracking.<br />
+`LangGraph` · `FastAPI` · `SQLite`
 
-<img alt="Python, C++, TypeScript, JavaScript" src="https://skillicons.dev/icons?i=python,cpp,ts,js&amp;theme=dark" />
+**[ScrapeIT](https://github.com/gupta-ritik/ScrapeIT)**<br />
+Extracts product listings and compares prices across retail sites in a single search.<br />
+`Python` · `Flask` · `Beautiful Soup` · `Requests`
 
-**Backend & data**
+**[Grand Theft Developer](https://github.com/gupta-ritik/GTA6)** (private source) · [Live portfolio](https://grand-theft-developer-xi.vercel.app/)<br />
+A GTA VI-inspired portfolio with cinematic, scroll-driven scenes.<br />
+`React` · `GSAP` · `Lenis` · `Vite`
 
-<img alt="FastAPI, PostgreSQL, Redis, MongoDB, Node.js" src="https://skillicons.dev/icons?i=fastapi,postgres,redis,mongodb,nodejs&amp;theme=dark" />
+## `git log --graph`
 
-**AI & machine learning**
+<p>
+  <img width="342" src="https://github-readme-stats-fast.vercel.app/api?username=gupta-ritik&amp;show_icons=true&amp;hide_title=true&amp;hide_rank=true&amp;bg_color=090d14&amp;title_color=77baff&amp;text_color=e4ecf7&amp;icon_color=62eea4&amp;border_color=29394d" alt="GitHub statistics for gupta-ritik" />
+  <img width="342" src="https://streak-stats.demolab.com/?user=gupta-ritik&amp;background=090D14&amp;border=29394D&amp;stroke=29394D&amp;ring=62EEA4&amp;fire=77BAFF&amp;currStreakLabel=77BAFF&amp;currStreakNum=E4ECF7&amp;sideNums=E4ECF7&amp;sideLabels=A8BBD1&amp;dates=A8BBD1" alt="Contribution streak for gupta-ritik" />
+</p>
 
-![LangGraph](https://img.shields.io/badge/LangGraph-0D1117?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=flat-square) ![MCP](https://img.shields.io/badge/Model_Context_Protocol-0D1117?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=flat-square&logo=tensorflow) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0D1117?style=flat-square&logo=scikitlearn) ![Ollama](https://img.shields.io/badge/Ollama-0D1117?style=flat-square)
+<img width="720" src="https://raw.githubusercontent.com/gupta-ritik/gupta-ritik/output/activity.svg" alt="GitHub activity for gupta-ritik over the last 30 days" />
 
-**Frontend & developer tools**
+## `./contribution-snake`
 
-<img alt="Next.js, React, Tailwind, Docker, Git, GitHub, Linux, VS Code" src="https://skillicons.dev/icons?i=nextjs,react,tailwind,docker,git,github,linux,vscode&amp;theme=dark" />
-
-## 04 / Engineering journey
-
-| Experience | Role |
-| :--- | :--- |
-| Wissen Infotech | Associate Software Engineer — AI/ML |
-| NIT Calicut | B.Tech, Electrical and Electronics Engineering, 2026 |
-| Google Developer Student Clubs | Web Team Lead |
-| Foundation For Excellence | FFE Scholar |
-
-## 05 / GitHub activity
-
-<div align="center">
-  <img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=gupta-ritik&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=58A6FF" />
-  <img width="48%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=gupta-ritik&amp;theme=github-dark-blue&amp;hide_border=true" />
-  <img width="100%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=gupta-ritik&amp;theme=github-compact&amp;hide_border=true&amp;area=true" />
-</div>
-
-<details>
-<summary>Contribution animation — enable the included workflow first</summary>
-<br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gupta-ritik/gupta-ritik/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gupta-ritik/gupta-ritik/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="Ritik's contribution snake" src="https://raw.githubusercontent.com/gupta-ritik/gupta-ritik/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gupta-ritik/gupta-ritik/output/contribution-snake-dark.svg" />
+  <img width="720" src="https://raw.githubusercontent.com/gupta-ritik/gupta-ritik/output/contribution-snake.svg" alt="Animated snake traversing the gupta-ritik GitHub contribution grid" />
 </picture>
-</details>
 
-## 06 / Current focus
+## `open ~/portfolio`
 
-- Reliable agentic AI workflows, tool calling and evaluation.
-- Production-grade Python and FastAPI backend architecture.
-- Distributed systems, system design and competitive programming.
-- Building and documenting open-source projects.
-
-<div align="center">
-  <p><b>Engineer. Build. Iterate. Repeat.</b></p>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=gupta-ritik&amp;label=Profile%20views&amp;color=172554&amp;style=flat-square" />
-  <img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090D16,50:172554,100:7C3AED&amp;height=100&amp;section=footer" />
-</div>
+[Explore Grand Theft Developer](https://grand-theft-developer-xi.vercel.app/) · [Email Ritik](mailto:ritiknitc@gmail.com)
