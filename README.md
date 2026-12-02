@@ -2,7 +2,7 @@
 <div align="center">
   <img width="100%" alt="Ritik Gupta — Software Engineer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090D16,50:172554,100:7C3AED&amp;height=220&amp;section=header&amp;text=RITIK%20GUPTA&amp;fontColor=E2E8F0&amp;fontSize=48&amp;fontAlignY=38&amp;desc=Software%20Engineer%20%2F%20Agentic%20AI%20%2F%20Backend%20Systems&amp;descAlignY=58&amp;descSize=16&amp;animation=fadeIn" />
   <img alt="Engineering focus" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+intelligent+software+systems;Agentic+AI+%7C+Backend+Engineering;From+prototype+to+production;Always+building.+Always+learning." />
-  <p><b>Software Engineer @ Wissen Infotech · NIT Calicut '26 · India</b></p>
+  <p><b>Software Engineer · NIT Calicut '26 · India</b></p>
   <a href="https://grand-theft-developer-xi.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /></a>
   <a href="mailto:ritiknitc@gmail.com"><img alt="Email" src="https://img.shields.io/badge/CONTACT-0D1117?style=for-the-badge&amp;logo=gmail&amp;logoColor=58A6FF" /></a>
   <a href="https://github.com/gupta-ritik"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
