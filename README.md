@@ -10,40 +10,55 @@ I build AI agents with explicit validation and backend services that show what h
 
 ## `ls ~/projects`
 
-### Text-to-SQL AI Agent
-
-Answers questions about uploaded datasets with validated, read-only PostgreSQL queries, result tables, and charts.
-
-`LangGraph` · `FastAPI` · `PostgreSQL` · `Next.js`<br />
-[Source](https://github.com/gupta-ritik/Text-to-SQL) · [Live demo ↗](https://text-to-sql-rho.vercel.app/)
-
-### CareFlow
-
-Coordinates hospital discharge paperwork, surfaces departmental blockers, and routes sensitive actions for human approval.
-
-`LangGraph` · `FastAPI` · `PostgreSQL` · `Redis`<br />
-[Source](https://github.com/gupta-ritik/CareFlow) · [Live demo ↗](https://careflow-tan.vercel.app/)
-
-### AI Academy
-
-Turns LangGraph notebooks into lessons with interactive workflow graphs and study-progress tracking.
-
-`LangGraph` · `FastAPI` · `SQLite`<br />
-[Private source](https://github.com/gupta-ritik/LangGraph) · [Live demo ↗](https://ai-academy-six-phi.vercel.app/) (sign-in)
-
-### ScrapeIT
-
-Extracts product listings and compares prices across retail sites in a single search.
-
-`Python` · `Flask` · `Beautiful Soup` · `Requests`<br />
-[Source](https://github.com/gupta-ritik/ScrapeIT)
-
-### Grand Theft Developer
-
-A GTA VI-inspired portfolio with cinematic, scroll-driven scenes.
-
-`React` · `GSAP` · `Lenis` · `Vite`<br />
-[Private source](https://github.com/gupta-ritik/GTA6) · [Live portfolio ↗](https://grand-theft-developer-xi.vercel.app/)
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="84" valign="middle" align="center"><a href="https://text-to-sql-rho.vercel.app/"><img src="assets/projects/text-to-sql.svg" width="58" height="58" alt="Open the Text-to-SQL demo" /></a></td>
+      <td>
+        <strong>Text-to-SQL AI Agent</strong><br />
+        Queries uploaded datasets in plain language and returns validated, read-only SQL with tables and charts.<br />
+        <code>LangGraph</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>Next.js</code><br />
+        <a href="https://github.com/gupta-ritik/Text-to-SQL">Source</a> · <a href="https://text-to-sql-rho.vercel.app/">Live demo ↗</a>
+      </td>
+    </tr>
+    <tr>
+      <td width="84" valign="middle" align="center"><a href="https://careflow-tan.vercel.app/"><img src="assets/projects/careflow.svg" width="58" height="58" alt="Open the CareFlow demo" /></a></td>
+      <td>
+        <strong>CareFlow</strong><br />
+        Coordinates hospital discharge paperwork and routes blockers to staff for review.<br />
+        <code>LangGraph</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>Redis</code><br />
+        <a href="https://github.com/gupta-ritik/CareFlow">Source</a> · <a href="https://careflow-tan.vercel.app/">Live demo ↗</a>
+      </td>
+    </tr>
+    <tr>
+      <td width="84" valign="middle" align="center"><a href="https://ai-academy-six-phi.vercel.app/"><img src="assets/projects/ai-academy.svg" width="58" height="58" alt="Open AI Academy" /></a></td>
+      <td>
+        <strong>AI Academy</strong><br />
+        Turns LangGraph notebooks into interactive lessons with workflow graphs and progress tracking.<br />
+        <code>LangGraph</code> · <code>FastAPI</code> · <code>SQLite</code><br />
+        <a href="https://github.com/gupta-ritik/LangGraph">Private source</a> · <a href="https://ai-academy-six-phi.vercel.app/">Live demo ↗</a> (sign-in)
+      </td>
+    </tr>
+    <tr>
+      <td width="84" valign="middle" align="center"><a href="https://github.com/gupta-ritik/ScrapeIT"><img src="assets/projects/scrapeit.svg" width="58" height="58" alt="Open the ScrapeIT repository" /></a></td>
+      <td>
+        <strong>ScrapeIT</strong><br />
+        Collects retail listings and compares product prices in a single search.<br />
+        <code>Python</code> · <code>Flask</code> · <code>Beautiful Soup</code> · <code>Requests</code><br />
+        <a href="https://github.com/gupta-ritik/ScrapeIT">Source</a>
+      </td>
+    </tr>
+    <tr>
+      <td width="84" valign="middle" align="center"><a href="https://grand-theft-developer-xi.vercel.app/"><img src="assets/projects/grand-theft-developer.svg" width="58" height="58" alt="Open the Grand Theft Developer portfolio" /></a></td>
+      <td>
+        <strong>Grand Theft Developer</strong><br />
+        A GTA VI-inspired developer portfolio with cinematic, scroll-driven scenes.<br />
+        <code>React</code> · <code>GSAP</code> · <code>Lenis</code> · <code>Vite</code><br />
+        <a href="https://github.com/gupta-ritik/GTA6">Private source</a> · <a href="https://grand-theft-developer-xi.vercel.app/">Portfolio ↗</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## `git log --graph`
 
