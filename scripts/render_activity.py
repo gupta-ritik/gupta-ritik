@@ -29,15 +29,15 @@ def render_activity(contributions: dict[date, int], end: date) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="720" height="226" viewBox="0 0 720 226" role="img" aria-labelledby="title summary">
   <title id="title">30-day GitHub activity</title>
   <desc id="summary">{label}</desc>
-  <rect x="1" y="1" width="718" height="224" rx="16" fill="#090d14" stroke="#29394d" stroke-width="2"/>
-  <path d="M54 70H692M54 127H692M54 184H692" stroke="#29394d"/>
-  <polygon points="{LEFT},{BOTTOM} {coordinates} {RIGHT},{BOTTOM}" fill="#14382f"/>
-  <polyline points="{coordinates}" fill="none" stroke="#62eea4" stroke-width="3" stroke-linejoin="round"/>
-  <g fill="#77baff">
+  <rect x="1" y="1" width="718" height="224" rx="12" fill="#0b1018" stroke="#2f3f54" stroke-width="2"/>
+  <path d="M54 70H692M54 127H692M54 184H692" stroke="#26364a"/>
+  <polygon points="{LEFT},{BOTTOM} {coordinates} {RIGHT},{BOTTOM}" fill="#16362e"/>
+  <polyline points="{coordinates}" fill="none" stroke="#77f2b0" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#87bfff">
 {markers}
   </g>
-  <g font-family="ui-monospace, Consolas, monospace" font-size="17" fill="#a8bbd1">
-    <text x="28" y="38" font-size="22" fill="#77baff">30-day activity</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="17" fill="#b5c7dd">
+    <text x="28" y="38" font-size="22" fill="#87bfff">30-day activity</text>
     <text x="692" y="38" text-anchor="end">{sum(counts)} contributions</text>
     <text x="42" y="76" text-anchor="end">{scale}</text>
     <text x="42" y="190" text-anchor="end">0</text>

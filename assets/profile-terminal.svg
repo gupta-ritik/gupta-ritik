@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="275" viewBox="0 0 760 275" role="img" aria-labelledby="title description">
+  <title id="title">Ritik Gupta's Zsh terminal</title>
+  <desc id="description">Ritik Gupta, Software Engineer. Agentic AI, Machine Learning, and Backend Engineering.</desc>
+  <style>
+    text { font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    .input { fill: #c6d5ea; font-size: 21px; }
+    .input tspan { fill: #77f2b0; }
+    .mask { fill: #0b1018; opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .type-name { --travel: 78px; animation: type .42s steps(6, end) .12s backwards; }
+      .type-focus { --travel: 166px; animation: type .65s steps(13, end) .82s backwards; }
+      .identity { animation: reveal .22s ease-out .56s both; }
+      .input-focus { animation: reveal .12s ease-out .76s both; }
+      .focus { animation: reveal .22s ease-out 1.5s both; }
+      .ready { animation: reveal .15s ease-out 1.72s both; }
+      .cursor { animation: blink 1s step-end 1.88s 6; }
+    }
+    @keyframes type {
+      from { opacity: 1; transform: translateX(0); }
+      to { opacity: 1; transform: translateX(var(--travel)); }
+    }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <rect x=".75" y=".75" width="758.5" height="273.5" rx="15" fill="#0b1018" stroke="#2f3f54" stroke-width="1.5"/>
+  <path d="M15 1.5h730a13.5 13.5 0 0 1 13.5 13.5V44H1.5V15A13.5 13.5 0 0 1 15 1.5Z" fill="#151e2b"/>
+  <path d="M1.5 44h757M32 221h696" stroke="#26364a"/>
+  <g>
+    <circle cx="24" cy="23" r="5.5" fill="#ff6963"/>
+    <circle cx="43" cy="23" r="5.5" fill="#ffc262"/>
+    <circle cx="62" cy="23" r="5.5" fill="#77f2b0"/>
+  </g>
+  <text x="380" y="29" text-anchor="middle" fill="#b5c7dd" font-size="16">ritik@dev: ~</text>
+  <text x="729" y="29" text-anchor="end" fill="#87bfff" font-size="16">zsh</text>
+
+  <text class="input" x="33" y="85"><tspan>~ % </tspan>whoami</text>
+  <rect class="mask type-name" x="83" y="64" width="78" height="26"/>
+  <g class="identity">
+    <text x="29" y="151" fill="#f2f6ff" font-size="65" font-weight="700" letter-spacing="-3">Ritik Gupta</text>
+    <text x="34" y="188" fill="#87bfff" font-size="26">Software Engineer</text>
+  </g>
+
+  <path d="M453 68v124" stroke="#26364a"/>
+  <g class="input-focus">
+    <text class="input" x="479" y="85"><tspan>~ % </tspan>cat focus.txt</text>
+    <rect class="mask type-focus" x="529" y="64" width="166" height="26"/>
+  </g>
+  <g class="focus" font-size="20" fill="#d7e4f5">
+    <path d="M480 116h9m-9 30h9m-9 30h9" stroke="#77f2b0" stroke-width="2" stroke-linecap="round"/>
+    <text x="501" y="123">Agentic AI</text>
+    <text x="501" y="153">Machine Learning</text>
+    <text x="501" y="183">Backend Engineering</text>
+  </g>
+
+  <g class="ready">
+    <text class="input" x="33" y="252"><tspan>~ %</tspan></text>
+    <rect class="cursor" x="84" y="235" width="11" height="20" rx="2" fill="#77f2b0"/>
+  </g>
+</svg>
