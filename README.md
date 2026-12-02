@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="720" alt="Ritik Gupta — Software Engineer. Agentic AI, Machine Learning, and Backend Engineering." />
+  <img src="assets/zsh-terminal.svg" width="720" alt="Ritik Gupta — Software Engineer. Agentic AI, Machine Learning, and Backend Engineering." />
 </p>
 
 ## `whoami`
